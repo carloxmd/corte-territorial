@@ -1,5 +1,7 @@
 # Corte Territorial · Plugin para QGIS
 
+[Español](#corte-territorial--plugin-para-qgis) · [English](#english)
+
 Dibuja cortes de terreno a partir de un DEM y marca la parte que cruza un área: un predio, una zona o cualquier polígono. Mide cada cruce y arma una lámina lista para Illustrator, InDesign o AutoCAD.
 
 ![Lámina de un solo corte](docs/lamina-un-corte.png)
@@ -20,7 +22,7 @@ Dibuja cortes de terreno a partir de un DEM y marca la parte que cruza un área:
 
 ## Instalar
 
-1. Descarga [corte_territorial-0.5.0.zip](descargas/corte_territorial-0.5.0.zip) (botón **Download raw file**).
+1. Descarga `corte_territorial-0.5.0.zip` desde [Releases](https://github.com/carloxmd/corte-territorial/releases).
 2. En QGIS: *Complementos > Administrar e instalar complementos > Instalar a partir de ZIP*.
 3. Pulsa el botón nuevo en la barra de herramientas. El panel se abre abajo.
 
@@ -52,7 +54,6 @@ corte_territorial/     el plugin
   archivo.py           cortes guardados en GeoPackage
   mapa.py, panel.py    herramientas del mapa e interfaz
 pruebas/               pruebas con superficies de resultado conocido
-descargas/             ZIP instalable
 docs/                  ejemplos
 ```
 
@@ -61,3 +62,27 @@ Para ejecutar las pruebas, con el Python de QGIS: `python pruebas/test_corte.py`
 ## Licencia
 
 [MIT](LICENSE). Desarrollado por MSc. Arq. Carlos Morales Dávila, con apoyo de IA.
+
+---
+
+## English
+
+**Corte Territorial** is a QGIS plugin that draws terrain cross-sections from a DEM and highlights the part that crosses an area: a plot, a zone or any polygon. It measures each crossing and lays out a sheet ready for Illustrator, InDesign or AutoCAD.
+
+- **Single section:** draw a line on the map or use an existing one.
+- **Serial sections:** draw a quadrant, choose the starting side and the spacing, and get up to 60 parallel sections. You can move, rotate and resize the quadrant on the map, or use the lines of a layer instead.
+- **Areas and references:** highlight one or more polygons and label crossings with roads, rivers or boundaries.
+- **Measurements:** length, elevations, elevation difference and average slope of each crossing.
+- **Sheet with live preview:** A4 or A3, automatic or fixed scale and vertical exaggeration, location plan and viewing direction.
+- **Exports** to SVG with editable text, PDF, PNG at 300 dpi, DXF in metres and CSV.
+- **Saves and reopens** sections in a GeoPackage you can share.
+
+**Install:** download `corte_territorial-0.5.0.zip` from [Releases](https://github.com/carloxmd/corte-territorial/releases), then in QGIS go to *Plugins > Manage and Install Plugins > Install from ZIP*. Do not use *Code > Download ZIP*.
+
+**Compatibility:** declared for QGIS 3.34 to 3.99. Automated tests were run on QGIS 3.34.4 and 3.44.14 on Linux. Not tested on QGIS 4. No external dependencies.
+
+**Language:** the interface is in Spanish. The [English guide](corte_territorial/README.txt) explains every label.
+
+**Limitations:** intended for reading the terrain at a territorial scale. It does not replace a topographic survey and is not suitable for design or earthworks.
+
+**Licence:** [MIT](LICENSE).

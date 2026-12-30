@@ -1,14 +1,21 @@
 [general]
 name=Corte Territorial
-description=Cortes de terreno desde un DEM que marcan los tramos dentro de un área, con lámina exportable.
-about=Dibuja uno o varios cortes paralelos a partir de un DEM, marca los tramos que caen dentro de una o varias áreas (un predio, una zona), los mide y arma una lámina en SVG, PDF, PNG, DXF o CSV. Sirve para lectura territorial, no para diseño ni movimiento de tierras.
+description=Terrain cross-sections from a DEM, single or in series, that highlight and measure the area they cross. Exports ready-to-use sheets.
+about=Draws one terrain section or a series of parallel sections from a DEM, highlights the part that crosses one or more areas (a plot, a zone, any polygon) and measures each crossing: length, elevations, elevation difference and average slope. It lays out a sheet with a location plan and viewing direction, with live preview, and exports to SVG, PDF, PNG, DXF and CSV. Sections can be saved to a GeoPackage and reopened. The interface is in Spanish; an English guide is included in README.txt. It needs no external dependencies. Intended for reading the terrain at a territorial scale, not for design or earthworks.
+    ---
+    Dibuja uno o varios cortes paralelos a partir de un DEM, marca los tramos que cruzan una o varias áreas (un predio, una zona), los mide y arma una lámina en SVG, PDF, PNG, DXF o CSV. La interfaz está en español. Sirve para lectura territorial, no para diseño ni movimiento de tierras.
 version=0.5.0
 qgisMinimumVersion=3.34
 qgisMaximumVersion=3.99
 author=MSc. Arq. Carlos Morales Dávila
+email=carloxmd@gmail.com
+homepage=https://github.com/carloxmd/corte-territorial
+repository=https://github.com/carloxmd/corte-territorial
+tracker=https://github.com/carloxmd/corte-territorial/issues
+license=MIT
 category=Raster
 icon=icono.svg
-tags=perfil,corte,terreno,dem,seccion,urbanismo
+tags=profile,cross-section,terrain,elevation,perfil,corte,terreno,dem,seccion,urbanismo
 experimental=True
 deprecated=False
 hasProcessingProvider=no

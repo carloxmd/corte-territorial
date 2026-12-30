@@ -1,5 +1,15 @@
-CORTE TERRITORIAL 0.5.0 (versión de prueba)
-Desarrollado por MSc. Arq. Carlos Morales Dávila. Programado con apoyo de IA.
+CORTE TERRITORIAL 0.5.0
+Plugin para QGIS. Desarrollado por MSc. Arq. Carlos Morales Dávila, con apoyo de IA.
+Código y nuevas versiones: https://github.com/carloxmd/corte-territorial
+English version: README.txt
+
+QUÉ HACE
+Dibuja cortes de terreno a partir de un DEM, uno solo o varios paralelos, y marca la parte que cruza un área: un
+predio, una zona o cualquier polígono. Mide cada cruce y arma una lámina para Illustrator, InDesign o AutoCAD.
+
+REQUISITOS
+QGIS 3.34 o posterior de la serie 3. Probado en 3.34 y 3.44; no está probado en QGIS 4. No necesita instalar nada más.
+Un DEM cargado en el proyecto y, si quieres marcar un área, una capa de polígonos o de líneas cerradas.
 
 INSTALAR
 1. En QGIS: Complementos > Administrar e instalar complementos > Instalar a partir de ZIP.
@@ -65,3 +75,6 @@ Sirve para lectura territorial. No reemplaza un levantamiento topográfico.
 El plugin avisa cuando un área cruzada abarca menos de 10 celdas del DEM; ese umbral es un criterio propio.
 La línea y el cuadrante no se guardan con el proyecto de QGIS: usa «Guardar corte».
 Las curvas de nivel del plano de ubicación son aproximadas.
+
+LICENCIA
+MIT. El texto completo está en el archivo LICENSE.
