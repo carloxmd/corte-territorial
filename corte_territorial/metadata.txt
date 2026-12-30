@@ -1,0 +1,20 @@
+[general]
+name=Corte Territorial
+description=Cortes de terreno desde un DEM que marcan los tramos dentro de un área, con lámina exportable.
+about=Dibuja uno o varios cortes paralelos a partir de un DEM, marca los tramos que caen dentro de una o varias áreas (un predio, una zona), los mide y arma una lámina en SVG, PDF, PNG, DXF o CSV. Sirve para lectura territorial, no para diseño ni movimiento de tierras.
+version=0.5.0
+qgisMinimumVersion=3.34
+qgisMaximumVersion=3.99
+author=MSc. Arq. Carlos Morales Dávila
+category=Raster
+icon=icono.svg
+tags=perfil,corte,terreno,dem,seccion,urbanismo
+experimental=True
+deprecated=False
+hasProcessingProvider=no
+changelog=0.5.0 Sentido de vista en el mapa, en el plano y en el texto de la lámina. Plano de ubicación en la lámina de un solo corte.
+    0.4.1 Opción para renombrar en orden solo los cortes incluidos.
+    0.4.0 Guardar y reabrir cortes en un GeoPackage. Usar como serie las líneas de una capa.
+    0.3.0 Cortes en serie desde un cuadrante, con vista previa, lámina comparativa y plano de ubicación. Panel en tres pestañas.
+    0.2.0 Nombre escrito a mano para cada capa; columna «Área cruzada»; los números ya no se usan como nombre por defecto.
+    0.1.0 Primera versión de prueba.

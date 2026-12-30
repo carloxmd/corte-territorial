@@ -1,0 +1,67 @@
+CORTE TERRITORIAL 0.5.0 (versión de prueba)
+Desarrollado por MSc. Arq. Carlos Morales Dávila. Programado con apoyo de IA.
+
+INSTALAR
+1. En QGIS: Complementos > Administrar e instalar complementos > Instalar a partir de ZIP.
+2. Elige corte_territorial-0.5.0.zip y pulsa Instalar complemento. Si ya tenías una versión anterior, la reemplaza.
+3. Aparece un botón nuevo en la barra. Al pulsarlo se abre el panel, abajo.
+   Si el botón no aparece, marca «Corte Territorial» en la pestaña Instalados.
+
+UN CORTE
+1. En «Trazo», elige el DEM y pulsa «Dibujar línea»: clic para cada vértice, clic derecho para terminar, Esc para
+   empezar de nuevo. También puedes seleccionar una línea de una capa y pulsar «Usar línea seleccionada».
+2. En «Capas», agrega el área que quieres marcar. Acepta polígonos y perímetros dibujados como línea cerrada.
+   Escribe el nombre que saldrá en la lámina o elige un campo; si no, se usa el nombre de la capa.
+   En «Referencias» puedes agregar vías, ríos o límites: se rotula el punto donde el corte los cruza.
+3. En «Lámina», ajusta título, tamaño, escala y exageración. En «Automática» el plugin elige valores que caben.
+4. Pulsa «Exportar».
+
+CORTES EN SERIE
+1. Elige «Cortes en serie» y pulsa «Dibujar cuadrante». Dos clics marcan el lado de partida; el tercero, el fondo.
+2. Fija la distancia entre cortes y, si quieres, otro lado de partida. Son 60 cortes como máximo.
+   En lugar del cuadrante puedes pulsar «Usar capa de líneas»: cada línea de la capa es un corte. Si hay líneas
+   seleccionadas, usa solo esas. En ese caso no se usan la distancia, el lado de partida ni el giro.
+3. Para ajustar el cuadrante: arrastra el interior para moverlo, una esquina para cambiar su tamaño o el círculo
+   para girarlo. Si usaste otra herramienta del mapa, pulsa «Mover o girar» para volver.
+   Mientras arrastras se mueven las líneas; los perfiles se recalculan al soltar.
+4. En la lista de la derecha, desmarca los cortes que no quieras. Un clic resalta el corte en el mapa;
+   doble clic, en la lista o en la lámina, lo abre en grande.
+   Con «Renombrar en orden los cortes incluidos», las letras se reparten solo entre los que quedan, sin saltos.
+   Si luego cambias la selección, las letras cambian: ciérrala antes de entregar una lámina.
+5. Todos los cortes comparten escala, exageración y rango de cotas. Si no caben, la lámina sigue en otra página.
+
+SENTIDO DE VISTA
+En el perfil, A queda a la izquierda y A' a la derecha. El trazo corto en los extremos de cada corte, en el mapa y en
+el plano de ubicación, señala hacia dónde se mira; la lámina también lo dice en texto. «Invertir sentido» lo cambia.
+Si la línea tiene quiebres o los cortes no miran al mismo lado, la lámina dice «Vista variable».
+El plano de ubicación se quita en la pestaña «3. Lámina»; sin él, el perfil usa todo el ancho.
+
+GUARDAR, REABRIR Y COMPARTIR
+«Guardar corte» escribe un GeoPackage (.gpkg) con las líneas, el cuadrante y toda la configuración. Si eliges un
+archivo que ya existe, el corte se agrega a él; no se borra lo anterior.
+«Abrir corte guardado» muestra la lista de cortes del archivo y restaura el que elijas.
+- El archivo no contiene el DEM ni las demás capas: guarda su nombre y su ruta. Si no están en el proyecto, el plugin
+  ofrece agregarlas. Busca primero junto al .gpkg, así que para compartir conviene copiar todo en una misma carpeta.
+- Al reabrir, los perfiles se vuelven a calcular. Si el DEM o las áreas cambiaron, el resultado también cambia.
+- Quien no tenga el plugin puede cargar el .gpkg en QGIS y ver las líneas y los cuadrantes. Si edita ahí las líneas,
+  ábrelas con «Usar capa de líneas»; «Abrir corte guardado» restaura el trazo original.
+
+EXPORTAR
+SVG   Illustrator: textos editables y un grupo por tipo de elemento. En una serie, un archivo por página.
+PDF   InDesign o impresión: vectorial, con todas las páginas.
+PNG   300 dpi.
+DXF   AutoCAD, en metros. X = distancia, Y = cota. En una serie, cada corte baja un valor redondo, anotado
+      en el dibujo (por ejemplo, Y = cota - 450). La opción normal conserva la escala vertical real.
+CSV   Dos tablas: el perfil punto a punto y las áreas cruzadas.
+En una serie también puedes exportar un archivo por corte, o las líneas de corte como capa temporal.
+
+CÓMO SE MIDE
+Las distancias son horizontales, en metros, en la zona UTM WGS 84 de la línea. El DEM no se reproyecta.
+Las cotas se interpolan entre las cuatro celdas vecinas, con un punto por celda más la entrada y la salida de cada área.
+Desnivel = cota de salida menos cota de entrada. Pendiente media = desnivel / longitud horizontal.
+
+LÍMITES
+Sirve para lectura territorial. No reemplaza un levantamiento topográfico.
+El plugin avisa cuando un área cruzada abarca menos de 10 celdas del DEM; ese umbral es un criterio propio.
+La línea y el cuadrante no se guardan con el proyecto de QGIS: usa «Guardar corte».
+Las curvas de nivel del plano de ubicación son aproximadas.
